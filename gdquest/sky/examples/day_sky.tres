@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://dh6ykun8bv60u"]
+
+[ext_resource type="Shader" uid="uid://cf08wv81if2t0" path="res://gdquest/sky/stylized_sky.gdshader" id="1_mjw78"]
+[ext_resource type="Texture2D" uid="uid://dvuwb0yce4sb7" path="res://gdquest/sky/assets/shooting_star_sampler.png" id="2_et7rj"]
+
+[resource]
+shader = ExtResource("1_mjw78")
+shader_parameter/cloud_shape_sampler = ExtResource("2_et7rj")
+shader_parameter/clouds_samples = 16
+shader_parameter/shadow_sample = 4
+shader_parameter/clouds_density = 0.5
+shader_parameter/clouds_scale = 1.0
+shader_parameter/clouds_smoothness = 0.035
+shader_parameter/clouds_light_color = Color(0, 0, 0, 1)
+shader_parameter/clouds_shadow_intensity = 1.0
+shader_parameter/high_clouds_density = 0.0
+shader_parameter/top_color = Color(0.812394, 0.264892, 0.554007, 1)
+shader_parameter/bottom_color = Color(0, 0, 0, 1)
+shader_parameter/sun_scatter = Color(0.514805, 0.482584, 0.707763, 1)
+shader_parameter/astro_tint = Color(0, 0, 0, 1)
+shader_parameter/astro_scale = 1.0
+shader_parameter/astro_intensity = 1.0
+shader_parameter/stars_intensity = 0.0
+shader_parameter/shooting_stars_intensity = 0.0
+shader_parameter/shooting_star_tint = Color(0, 0, 0, 1)
